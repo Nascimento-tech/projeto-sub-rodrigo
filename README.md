@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sistema de reservas de salas
 
 API de reuniões feita em C# com .NET 10, Controllers e SQLite.
@@ -33,3 +34,6 @@ O arquivo schema.sql mostra as tabelas e as regras principais do banco.
 
 
 
+=======
+# projeto-sub-rodrigo
+>>>>>>> origin/main
